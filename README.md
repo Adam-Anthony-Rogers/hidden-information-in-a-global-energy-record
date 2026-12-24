@@ -1,29 +1,36 @@
 # Hidden information in a global energy record
 
-**Adam Anthony Rogers** · *Quotiens*, Volume 1, Issue 1 · Version 6 · 23 December 2026
+**Adam Anthony Rogers** · *Quotiens*, Volume 1, Issue 1 · December 2026
 
-[Read the paper (PDF)](./Hidden-Information-in-a-Global-Energy-Record%20-Adam%20Anthony%20Rogers%281%29.pdf) · [Download the source and reproducibility checks (ZIP)](./Ising-Reproducibility%20-%20Adam%20Anthony%20Rogers%281%29.zip)
+[Read the complete issue (PDF, 48 pages)](./Quotiens-Issue-1-Complete.pdf) · [Download Online Resource 1 (ZIP)](./Quotiens-Issue-1-Source.zip?raw=true)
+
+This final issue supersedes the earlier preprint.
 
 ## What can a perfect energy record reveal?
 
-Imagine watching a ring of magnets forever. You know its starting energy and measure the energy after every attempted update, including attempts that leave it unchanged. You never see which magnet was selected. Can you recover the original arrangement?
+Imagine watching a ring of magnets forever. You know its starting energy and measure the total energy after every attempted update, even when it stays the same. You never see which magnet was selected. How much can you learn about the initial arrangement?
 
-The paper presents a proposed proof of two results for a uniform, zero-field Ising ring in thermal equilibrium with random-site heat-bath updates.
+The article studies a uniform, zero-field Ising ring in thermal equilibrium with random-site heat-bath updates. At **2βJ = ln 2**, it reports two limits for the average information gained about the initial arrangement of domain walls beyond what the starting energy already reveals.
 
-- **Exact recovery becomes vanishingly unlikely.** As the ring grows, even the best estimator’s probability of recovering the initial pattern of domain walls tends to zero. Rotations and reflections count as correct.
-- **The information gain has a finite limit.** At 2βJ = ln 2, the entire subsequent energy record reveals an average of **0.0827734072 bits** about that pattern beyond the initial energy in the large-ring limit, rounded to ten decimal places. About **96.15%** of that gain comes in the first sweep, one attempted update per spin on average.
+| Observation | Limiting information gain |
+| --- | ---: |
+| Energy after every attempted update, over an unlimited time | **0.0827734072 bits** |
+| Energy snapshots, taking the large-ring limit first, refining the sampling grid next and extending the observation time last | **0.0215363566 bits** |
 
-The bit value is an equilibrium average in the limit of large rings. Individual records can reveal more or less. The proposed analytic proof awaits independent mathematical review.
+Counting the energy changes between snapshots recovers the complete-record limit on any fixed time interval as the ring grows and the grid becomes finer. Even with the complete energy record, the probability of recovering the initial arrangement up to rotation and reflection decreases exponentially with ring size.
 
-## Checking the result
+See Theorems 1 and 2 on page 7 and Proposition 4 on page 8. The numerical results begin on page 29.
 
-Theorem 1 and Corollary 3 state the results on page 6. Table 1 on page 19 gives the numerical bounds, and Section 9 on page 20 summarizes the conclusions.
+## Reproducing the calculations
 
-Extract the ZIP and run the following from the extracted directory with Python 3.10 or later.
+Online Resource 1 contains the LaTeX source, numerical certificates, supplementary note, figure data and Python programs. Extract the ZIP into an empty folder. From the directory containing `run_checks.py`, use Python 3.10 or later to run the standard checks.
 
 ```sh
-cd Quotiens-Issue-1-v6
 python3 -B run_checks.py --verify
 ```
 
-The archive includes the LaTeX source, numerical certificates, plotting data and instructions for the optional NumPy check. The computational checks verify the numerical bounds and supporting identities. The proof connecting the limiting formula to the full discrete energy record requires mathematical review.
+The archive’s README gives instructions for additional checks and for rebuilding the issue. The programs check numerical bounds and finite examples. The article gives the mathematical arguments for the limiting results.
+
+## Citation
+
+Rogers, Adam Anthony. “Hidden information in a global energy record.” *Quotiens* 1, no. 1 (December 2026), 3–48.

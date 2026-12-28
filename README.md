@@ -46,3 +46,14 @@ Rogers, Adam Anthony. “Hidden information in a global energy record.” *Quoti
 Use `citation.bib` in the ZIP for this article. The separate `PRA3.bib` entry and DOI [10.5281/zenodo.25706431](https://doi.org/10.5281/zenodo.25706431) identify the cited book, *Principles of Recorded Analysis*, third edition.
 
 [Previous 48-page issue and its source archive](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record/tree/b7e95d8d3c44c3b8cdf39b3db0d670c6a5eca470)
+
+## Quotiens · Volume 1
+
+| Issue | Article |
+| --- | --- |
+| 1 | **Hidden information in a global energy record** |
+| 2 | [A candidate fourth law for physical records](https://github.com/Adam-Anthony-Rogers/a-candidate-fourth-law-for-physical-records) |
+| 3 | [The first tetrahedral supports for three- and five-torsion](https://github.com/Adam-Anthony-Rogers/the-first-tetrahedral-supports-for-three-and-five-torsion) |
+| 4 | [Sharp receiver predictions for two-qubit channels with quantum memory](https://github.com/Adam-Anthony-Rogers/sharp-receiver-predictions-for-two-qubit-channels-with-quantum-memory) |
+| 5 | [Reliable identification from incomplete Fourier power measurements](https://github.com/Adam-Anthony-Rogers/reliable-identification-from-incomplete-fourier-power-measurements) |
+| 6 | [Identical electromagnetic records with different maximum signal speeds](https://github.com/Adam-Anthony-Rogers/identical-electromagnetic-records-with-different-maximum-signal-speeds) |

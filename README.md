@@ -1,5 +1,23 @@
 # Hidden information in a global energy record
 
+**Quotiens · Volume 1, Issue 1 · Zenodo v4 · manuscript revision 9**  
+Adam Anthony Rogers · Quotiens Press · Edition dated **31 December 2026**
+
+[Latest GitHub release](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record/releases/tag/v4) · [Zenodo DOI 10.5281/zenodo.25858602](https://doi.org/10.5281/zenodo.25858602)
+
+[Read the PDF](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record/releases/download/v4/Quotiens-01-Global-Energy-N9-v9.pdf) · [LaTeX source](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record/releases/download/v4/Quotiens-01-Global-Energy-N9-v9.tex) · [Source ZIP](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record/releases/download/v4/Quotiens-01-Global-Energy-N9-v9.zip)
+
+A record of total energy after hidden heat-bath updates can preserve limiting information about the initial wall orbit without recovering the exact update order. The revised 125-page article sets out the model assumptions, inference bounds and scope of computational verification.
+
+AI tools assisted with editing and computation. Independent human peer review remains outstanding.
+
+Original issue: 27 December 2026. Prior files, releases, commits and priority dates are retained.
+
+<details>
+<summary>Previous edition information (archived; retained for provenance)</summary>
+
+# Hidden information in a global energy record
+
 **Adam Anthony Rogers** · Swanson Reed, Fort Worth, Texas  
 *Quotiens* **1**(1), 1–106 · 27 December 2026
 
@@ -54,3 +72,6 @@ The ZIP includes `citation.bib` for this article and `PRA3.bib` for the cited bo
 | 1 | **Hidden information in a global energy record** |
 | 2 | [A candidate fourth law for physical records](https://github.com/Adam-Anthony-Rogers/a-candidate-fourth-law-for-physical-records) |
 | 3 | [The first tetrahedral supports for three- and five-torsion](https://github.com/Adam-Anthony-Rogers/the-first-tetrahedral-supports-for-three-and-five-torsion) |
+
+
+</details>
